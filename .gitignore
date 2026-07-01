@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# Outputs
+outputs/
+
+# Python cache
+.pytest_cache/
+
+# Operating System
+Thumbs.db
+.DS_Store
